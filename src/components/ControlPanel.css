@@ -1,0 +1,26 @@
+.control-panel {
+  background: rgba(255,255,255,.08);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px;
+  color: white;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.control-panel button {
+  flex: 1;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: linear-gradient(90deg, #2563eb, #06b6d4);
+  color: white;
+  transition: .3s;
+}
+
+.control-panel button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #aa3bff, #c084fc);
+}

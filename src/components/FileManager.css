@@ -1,0 +1,41 @@
+.file-manager {
+  background: rgba(255,255,255,.08);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px;
+  color: white;
+}
+
+.upload-box {
+  margin-bottom: 20px;
+}
+
+.upload-box input {
+  padding: 8px;
+  border-radius: 6px;
+  background: rgba(255,255,255,.1);
+  color: white;
+}
+
+.file-manager table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.file-manager th, .file-manager td {
+  padding: 12px;
+  border-bottom: 1px solid rgba(255,255,255,.15);
+}
+
+.file-manager button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+  color: white;
+  cursor: pointer;
+}
+
+.file-manager button:hover {
+  background: linear-gradient(90deg, #aa3bff, #c084fc);
+}

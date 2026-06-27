@@ -1,0 +1,116 @@
+/* General App Layout */
+.app {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #000;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+  background: #0a0a0f;
+  border-bottom: 1px solid #1e1e2e;
+  padding: 14px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 10;
+}
+
+/* Navbar Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #666;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #00d4ff;
+}
+
+/* Footer */
+.footer {
+  background: #0a0a0f;
+  border-top: 1px solid #1e1e2e;
+  color: #666;
+  padding: 16px 40px;
+  margin-top: auto;
+  font-size: 14px;
+}
+
+/* Control Panel */
+.control-panel {
+  margin: 20px;
+}
+
+.control-panel button {
+  margin: 10px;
+  padding: 12px 24px;
+  background: rgba(0, 212, 255, 0.1);
+  color: #00d4ff;
+  border: 1px solid #00d4ff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.2s;
+  width: auto;
+}
+
+.control-panel button:hover {
+  background: rgba(0, 212, 255, 0.2);
+}
+
+/* Report Section */
+.report {
+  margin: 20px;
+  padding: 20px;
+  background: #101018;
+  border: 1px solid #1e1e2e;
+  border-radius: 10px;
+  color: #ccc;
+}
+
+.report h2 {
+  margin-bottom: 10px;
+  color: #00d4ff;
+}
+
+.report table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.report th,
+.report td {
+  border: 1px solid #1e1e2e;
+  padding: 8px;
+  text-align: center;
+}
+
+.report th {
+  background: rgba(0, 212, 255, 0.1);
+  color: #00d4ff;
+}
+
+/* Screen Viewer */
+.screen-viewer {
+  border: 1px solid #1e1e2e;
+  margin: 20px;
+  padding: 20px;
+  background: #101018;
+  border-radius: 10px;
+  color: #ccc;
+}

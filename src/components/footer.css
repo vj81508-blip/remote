@@ -1,0 +1,239 @@
+/* ✅ Neutralise ALL sidebar/global button styles inside footer */
+.footer button {
+  width: auto !important;
+  padding: unset !important;
+  border: unset !important;
+  border-left: unset !important;
+  border-radius: unset !important;
+  background: unset !important;
+  color: unset !important;
+  font-size: unset !important;
+  font-weight: unset !important;
+  transform: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: unset !important;
+  gap: unset !important;
+}
+
+/* FOOTER BAR — full width by default (Home / Login / Navbar pages) */
+.footer {
+  position: fixed !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  background: #0E1218 !important;
+  border-top: 1px solid #1C222C !important;
+  padding: 3px 14px !important;     /* was 5px 16px — aur chhota */
+  min-height: 34px !important;      /* was 46px — aur chhota */
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  gap: 3px !important;              /* was 4px */
+  z-index: 1 !important;
+  box-sizing: border-box !important;
+  overflow: visible !important;
+}
+
+/* ✅ Sidebar-aware variant — only applied via <Footer withSidebar /> (used on /dashboard) */
+.footer.footer--sidebar {
+  left: 250px !important;
+  width: calc(100% - 250px) !important;
+}
+
+.footer-top {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: nowrap !important;
+  gap: 10px !important;
+  width: 100% !important;
+  min-height: 14px !important;      /* was 18px */
+}
+
+/* BRAND */
+.footer-logo {
+  font-family: 'Sora', sans-serif !important;
+  font-size: 10px !important;       /* was 12px */
+  font-weight: 700 !important;
+  color: #fff !important;
+  letter-spacing: -0.01em !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 4px !important;              /* was 6px */
+  flex-shrink: 0 !important;
+  white-space: nowrap !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+.footer-logo-mark {
+  color: #FFB020 !important;
+  font-size: 8px !important;        /* was 10px */
+}
+
+/* TABS */
+.footer-tabs {
+  display: flex !important;
+  gap: 4px !important;              /* was 6px */
+  flex-shrink: 0 !important;
+}
+
+.footer-tab {
+  background: transparent !important;
+  border: 1px solid #1C222C !important;
+  border-left: 1px solid #1C222C !important;
+  color: #6B7484 !important;
+  padding: 2px 8px !important;      /* was 3px 10px — aur chhota */
+  border-radius: 12px !important;   /* was 16px */
+  cursor: pointer !important;
+  font-size: 10px !important;       /* was 11px */
+  font-weight: 500 !important;
+  font-family: 'Inter', sans-serif !important;
+  transition: all 0.2s !important;
+  -webkit-appearance: none;
+  appearance: none;
+  width: auto !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 3px !important;
+  line-height: normal !important;
+  white-space: nowrap;
+}
+
+.footer-tab:hover,
+.footer-tab.active {
+  border-color: #FFB020 !important;
+  border-left-color: #FFB020 !important;
+  color: #FFB020 !important;
+  background: rgba(255, 176, 32, 0.08) !important;
+}
+
+/* PANEL — pops upward above footer */
+.footer-panel {
+  position: fixed !important;
+  bottom: 38px !important;          /* was 48px — matches new shorter footer */
+  right: 24px !important;
+  width: 340px !important;
+  background: #131820 !important;
+  border: 1px solid #1C222C !important;
+  border-radius: 12px !important;
+  padding: 12px 16px !important;    /* was 16px 20px */
+  animation: fadeUp 0.2s ease !important;
+  z-index: 20 !important;
+  box-shadow: 0 -8px 32px rgba(0, 0, 0, 0.6) !important;
+}
+
+.footer-panel h4 {
+  font-family: 'Sora', sans-serif;
+  color: #FFB020;
+  margin: 0 0 8px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 700;
+}
+
+.footer-panel-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 20px;
+  height: 20px;
+  border: none !important;
+  background: transparent !important;
+  color: #6B7484 !important;
+  font-size: 16px !important;
+  line-height: 1 !important;
+  cursor: pointer !important;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: color 0.2s !important;
+}
+
+.footer-panel-close:hover {
+  color: #FFB020 !important;
+}
+
+.footer-panel p {
+  color: #6B7484;
+  line-height: 1.6;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+
+.footer-panel ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.footer-panel ul li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #6B7484;
+  font-size: 12px;
+}
+
+.footer-panel ul a {
+  color: #9099A8;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-panel ul a:hover {
+  color: #FFB020;
+}
+
+/* COPYRIGHT */
+.footer-bottom {
+  border-top: 1px solid #1C222C !important;
+  padding-top: 3px !important;      /* was 4px */
+  text-align: center !important;
+  color: #3A4252 !important;
+  font-size: 9px !important;        /* was 10px */
+  width: 100% !important;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* RESPONSIVE — match Dashboard.css sidebar breakpoints (only affects .footer--sidebar) */
+@media (max-width: 768px) {
+  .footer {
+    padding: 4px 12px !important;
+  }
+  .footer.footer--sidebar {
+    left: 200px !important;
+    width: calc(100% - 200px) !important;
+  }
+  .footer-panel {
+    right: 16px !important;
+    width: 300px !important;
+    bottom: 36px !important;
+  }
+}
+
+@media (max-width: 540px) {
+  .footer {
+    padding: 4px 12px !important;
+  }
+  .footer.footer--sidebar {
+    left: 0 !important;
+    width: 100% !important;
+  }
+  .footer-panel {
+    right: 12px !important;
+    width: calc(100% - 24px) !important;
+    bottom: 36px !important;
+  }
+}
